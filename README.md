@@ -2,8 +2,6 @@
 
 Upload PDFs and ask questions in plain English. Every answer cites the exact passages it came from, and the app says "I don't know" when the documents don't contain the answer.
 
-**Demo video:** [add your Loom / YouTube link here]
-
 <!-- Add a screenshot or GIF here: ![AskMyDocs demo](docs/demo.gif) -->
 
 ## Why I built this
